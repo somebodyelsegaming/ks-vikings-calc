@@ -8,7 +8,7 @@ and whether all your infantry can go out.
 
 Live at **https://somebodyelsegaming.github.io/ks-vikings-calc/**
 
-One file, `index.html`, with no build step, no backend and no outside links.
+One file, `index.html`, with no build step, no backend and no outside files.
 Opening it straight from disk works.
 
 ## The math
